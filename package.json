@@ -1,0 +1,25 @@
+{
+  "name": "apick-building-register-export",
+  "version": "1.0.0",
+  "description": "건축물대장 표제부·전유부 내보내기 — 지번 코드로 건축물대장 항목(건물명·용도·구조·면적·층)을 내려받아 표로 정리합니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "building-register-export": "bin/building-register-export.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/building-register-export.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "building",
+    "document"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}

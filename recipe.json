@@ -1,0 +1,137 @@
+{
+  "id": "apick-building-register-export",
+  "bin": "building-register-export",
+  "title": "건축물대장 표제부·전유부 내보내기",
+  "description": "지번 코드로 건축물대장 항목(건물명·용도·구조·면적·층)을 내려받아 표로 정리합니다.",
+  "usage": "",
+  "input": {
+    "type": "none"
+  },
+  "options": [
+    {
+      "name": "sigungu",
+      "help": "시군구 코드 5자리",
+      "required": true
+    },
+    {
+      "name": "bjdong",
+      "help": "법정동 코드 5자리",
+      "required": true
+    },
+    {
+      "name": "bun",
+      "help": "본번 4자리",
+      "default": "0000"
+    },
+    {
+      "name": "ji",
+      "help": "부번 4자리",
+      "default": "0000"
+    },
+    {
+      "name": "ho",
+      "help": "호 이름(예: 1203호)"
+    },
+    {
+      "name": "type",
+      "help": "대장 종류"
+    }
+  ],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/bldrgst",
+      "params": {
+        "sigunguCd": "{opt.sigungu}",
+        "bjdongCd": "{opt.bjdong}",
+        "platGbCd": "0",
+        "bun": "{opt.bun}",
+        "ji": "{opt.ji}",
+        "hoNm": "{opt.ho}",
+        "type": "{opt.type}"
+      }
+    }
+  ],
+  "columns": [
+    {
+      "name": "소재지",
+      "path": [
+        "platPlc"
+      ]
+    },
+    {
+      "name": "도로명",
+      "path": [
+        "newPlatPlc"
+      ]
+    },
+    {
+      "name": "건물명",
+      "path": [
+        "bldNm"
+      ]
+    },
+    {
+      "name": "동",
+      "path": [
+        "dongNm"
+      ]
+    },
+    {
+      "name": "호",
+      "path": [
+        "hoNm"
+      ]
+    },
+    {
+      "name": "층",
+      "path": [
+        "flrNoNm"
+      ]
+    },
+    {
+      "name": "구분",
+      "path": [
+        "exposPubuseGbCdNm"
+      ]
+    },
+    {
+      "name": "용도",
+      "path": [
+        "mainPurpsCdNm"
+      ]
+    },
+    {
+      "name": "구조",
+      "path": [
+        "strctCdNm"
+      ]
+    },
+    {
+      "name": "면적(㎡)",
+      "path": [
+        "area"
+      ]
+    },
+    {
+      "name": "생성일",
+      "path": [
+        "crtnDay"
+      ],
+      "fmt": "date"
+    }
+  ],
+  "rows": {
+    "path": [
+      "items"
+    ]
+  },
+  "summary": [
+    {
+      "type": "sum",
+      "col": "면적(㎡)",
+      "title": "면적 합계"
+    }
+  ],
+  "noInputColumn": true
+}
