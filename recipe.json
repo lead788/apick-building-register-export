@@ -34,7 +34,7 @@
     },
     {
       "name": "type",
-      "help": "대장 종류"
+      "help": "대장 종류: title(표제부)·expos(전유부, 호 지정 시 필수)"
     }
   ],
   "steps": [
@@ -86,13 +86,16 @@
     {
       "name": "층",
       "path": [
-        "flrNoNm"
+        "flrNoNm",
+        "flrNo"
       ]
     },
     {
       "name": "구분",
       "path": [
-        "exposPubuseGbCdNm"
+        "exposPubuseGbCdNm",
+        "mainAtchGbCdNm",
+        "regstrKindCdNm"
       ]
     },
     {
@@ -110,8 +113,10 @@
     {
       "name": "면적(㎡)",
       "path": [
-        "area"
-      ]
+        "area",
+        "totArea"
+      ],
+      "fmt": "num"
     },
     {
       "name": "생성일",

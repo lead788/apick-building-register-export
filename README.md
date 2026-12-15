@@ -28,7 +28,7 @@ API 키는 [apick.app](https://apick.app) 가입 후 마이페이지에서 발�
 ## 사용법
 
 ```bash
-node bin/building-register-export.mjs --sigungu 11680 --bjdong 10100 --bun 0012 --ho 1203호
+node bin/building-register-export.mjs --sigungu 11680 --bjdong 10100 --bun 0808 --ho 1203호 --type expos
 ```
 
 **입력** — 입력 파일이 없습니다. 옵션만으로 실행합니다.
@@ -42,7 +42,7 @@ node bin/building-register-export.mjs --sigungu 11680 --bjdong 10100 --bun 0012 
 | `--bun` | 본번 4자리 | `0000` |
 | `--ji` | 부번 4자리 | `0000` |
 | `--ho` | 호 이름(예: 1203호) | - |
-| `--type` | 대장 종류 | - |
+| `--type` | 대장 종류: title(표제부)·expos(전유부, 호 지정 시 필수) | - |
 | `--out <파일>` | 결과 저장. 확장자(csv·json·md·html)로 형식 결정 | 표준 출력 |
 | `--format <형식>` | csv · json · md · html | `md` |
 | `--dry-run` | 호출하지 않고 요청 계획만 출력 | - |

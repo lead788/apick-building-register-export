@@ -4,8 +4,9 @@
   "sampleOptions": {
     "sigungu": "11680",
     "bjdong": "10100",
-    "bun": "0012",
-    "ho": "1203호"
+    "bun": "0808",
+    "ho": "1203호",
+    "type": "expos"
   },
   "mock": {
     "/rest/bldrgst": {
@@ -58,8 +59,9 @@
     "sigunguCd": "11680",
     "bjdongCd": "10100",
     "platGbCd": "0",
-    "bun": "0012",
+    "bun": "0808",
     "ji": "0000",
-    "hoNm": "1203호"
+    "hoNm": "1203호",
+    "type": "expos"
   }
 }
